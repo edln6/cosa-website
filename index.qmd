@@ -33,7 +33,7 @@ Developing tools for Seasonal Adjustment and Statistical Disclosure Control
 ::::: cosa-latest
 :::: cosa-latest-content
 ::: cosa-latest-tag
-UPCOMING EVENT
+
 :::
 
 ### OECD–Insee Workshop on Time Series Analysis
@@ -42,9 +42,13 @@ UPCOMING EVENT
 
 Paris, La Muette, France · **December 8–9, 2026**
 
-Abstract submission is open and will close on September 30, 2026.
+The 6th OECD–Insee Workshop on Time Series Analysis for Official Statistics was a great success. See you next year! 
 
-[Discover the workshop→](https://www.oecd.org/en/events/2026/12/6th-workshop-on-time-series-analysis-for-official-statistics.html)
+<!-- We would like to thank all participants, speakers and organisers for those two days of discussions, knowledge sharing and fruitful exchanges on time series analysis for official statistics. -->
+
+[More information on the Workshop→](https://cosa-grant.org/events#tsa-workshops) 
+
+[Discover the workshop (official website)→](https://www.oecd.org/en/events/2026/12/6th-workshop-on-time-series-analysis-for-official-statistics.html)
 ::::
 
 ![](posts/Conf_OECD_Dec2026/Logo_OECD_Insee_2026.png){width="250px"}

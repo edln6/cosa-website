@@ -342,6 +342,15 @@ COSA brings together experts from national statistical institutes across Europe,
 ::: {.cosa-team-grid}
 
 ::: {.cosa-person-card}
+![](img/photo_ollech.jpg){.cosa-person-photo}
+
+**Daniel Ollech**
+
+<span class="cosa-person-institution">Deutsche Bundesbank</span>
+<span class="cosa-person-role">Coordinator</span>
+:::
+
+::: {.cosa-person-card}
 <div class="cosa-avatar">CT</div>
 **Claudia Trevisan**
 
@@ -364,7 +373,7 @@ COSA brings together experts from national statistical institutes across Europe,
 
 ::: {.cosa-person-card}
 <div class="cosa-avatar">SG</div>
-**Seidel Gerald**
+**Gerald Seidel**
 
 <span class="cosa-person-institution">Arbeitsagentur</span>
 :::
@@ -407,7 +416,7 @@ COSA brings together experts from national statistical institutes across Europe,
 
 ::: {.cosa-person-card}
 <div class="cosa-avatar">KJ</div>
-**Kristoffer Jens**
+**Jens-Kristoffer Haug**
 
 <span class="cosa-person-institution">Statistics Norway</span>
 :::

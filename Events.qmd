@@ -5,8 +5,6 @@ title: ""
 
 # Events {.unnumbered}
 
-Petit texte ?
-
 ## TSA Workshops
 
 ::: {.cosa-event-card .cosa-event-upcoming}
@@ -16,21 +14,49 @@ Petit texte ?
 ::: {.cosa-event-content}
 
 ::: {.cosa-event-label}
-UPCOMING EVENT
+LATEST EVENT
 :::
 
-### OECD–Insee Workshop on Time Series Analysis
+### 6th OECD–Insee Workshop on Time Series Analysis
 
 **For official statistics**
 
 Paris, La Muette, France · **December 8–9, 2026**
 
-Abstract submission closed on September 30, 2026.
+The 6th OECD–Insee Workshop on Time Series Analysis for Official Statistics was a great success! 
 
-[Discover the workshop→](https://www.oecd.org/en/events/2026/12/6th-workshop-on-time-series-analysis-for-official-statistics.html)
+![](img/oecd_workshop2.jpg){.cosa-event-photo}
+
+We would like to thank all participants, speakers and organisers for those two days of discussions, knowledge sharing and fruitful exchanges on time series analysis for official statistics.
+
+All presentations are available on the [webpage of the workshop](https://www.oecd.org/en/events/2026/12/6th-workshop-on-time-series-analysis-for-official-statistics.html).
+
+![](img/oecd_workshop1.jpg){.cosa-event-photo}
 
 :::
 
+:::
+
+:::
+
+
+::: {.cosa-event-card .cosa-event-upcoming}
+
+::: {.cosa-event-layout}
+
+::: {.cosa-event-content}
+
+### 5th OECD–Insee Workshop on Time Series Analysis
+
+**For official statistics**
+
+Paris, La Muette, France · **December 3-4, 2026**
+
+A very lively 5th Edition of the Time Series Analysis for Official Statistics Workshop took place at OECD and via Zoom.
+
+The two main topics were Nowcasting and Seasonal Adjustment, with several talks were related to JDemetra+.
+
+:::
 ![](posts/Conf_OECD_Dec2026/Logo_OECD_Insee_2026.png){.cosa-event-logo}
 
 :::
@@ -38,6 +64,20 @@ Abstract submission closed on September 30, 2026.
 :::
 
 ## TSA Meetings
+
+::: {.cosa-event-card}
+
+::: {.cosa-event-label}
+PAST EVENT · DECEMBER 2026
+:::
+
+### TSA Report Meeting
+
+**Insee · Montrouge, France**
+
+Review and Outlook at the end of 2026.
+
+:::
 
 ::: {.cosa-event-card}
 
@@ -62,7 +102,7 @@ A hands-on meeting to work collaboratively and discuss ongoing developments.
 PAST EVENT · JUNE 2026
 :::
 
-### TSA Reporting Meeting
+### TSA Report Meeting
 
 **Madrid, Spain**
 
